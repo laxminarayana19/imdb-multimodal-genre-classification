@@ -90,6 +90,6 @@ Laxmi Narayana Gugulothu
 
 ---
 
-## 📌 Notes
+##  Notes
 
 This project was developed as part of a coursework assignment on GPU-accelerated deep learning using TensorFlow.
